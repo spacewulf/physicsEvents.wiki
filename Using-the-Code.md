@@ -10,7 +10,7 @@ In order to build it yourself, simply download the source code and open the phys
 
 ## First Launch
 
-Once you have the latest build, run the .exe file. From there, you will be given a few options, running the program, modifying the settings, and quitting. Upon first launch, you will need to modify the settings, as by default it has no path or filename to write to. 
+Once you have the latest build, run the .exe file. Upon first launch, you will be instructed to change the path and the name of the file, and you can only progress once you have set both of those values. You will then be greeted with a few options, running the program, modifying the settings, and quitting. Choose accordingly.
 
 ## Modifying the Settings
 
