@@ -2,6 +2,10 @@
 
 This will be a difficult task, as the fact that it uses the physics website is baked into the program itself, but it is not impossible. You will have to be mindful about what you change, otherwise it will result in an inoperable program. The following are the variables you will need to change in order to make this work for a different department, by class file.
 
+## Consistency Checks
+
+In the Physics department, we like to have the syntax of the title be `[Lecture Type] | [Title]` and the speaker be `[Name], [Position] ([Affiliation])`. I have it setup to check if the title is missing the `|` character, and hence flags it, similarly with parentheses in the speaker line. Adapt these to whatever you can see that would identify an error in the formatting. This is found in the GenerateWordDocument.cs file.
+
 ## Program.cs
 
 `string eventsUrl = "http://events.umich.edu/group/1965/rss?v=2&html_output=true"`
@@ -23,5 +27,19 @@ This is found within the `AssignDate` method, and is used to get the Url of the 
 `string stringHeader = "Physics Seminars and Colloquia ~ " + startDate.ToString("m", CultureInfo.CreateSpecificCulture("en")) + "-";`
 
 This creates the header for the document, typically formatted like this: "Physics Seminars and Colloquia ~ April 22-27, 2024." Adjust the wording however you'd like.
+
+`                    if (e.Speaker.Contains("(") == false | e.Speaker.Contains(")") == false)
+                    {
+                        runPropertiesSpeaker.Append(highlightSpeaker);
+                    }`
+
+Adapt this how you see fit.
+
+`                    if (e.Title.Contains("|") == false)
+                    {
+                        runPropertiesTitle.Append(highlightTitle);
+                    }`
+
+Adapt this how you see fit.
 
 
