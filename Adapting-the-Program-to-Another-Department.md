@@ -35,10 +35,7 @@ This creates the header for the document, typically formatted like this: "Physic
 
 Adapt this how you see fit.
 
-`                    if (e.Title.Contains("|") == false)
-                    {
-                        runPropertiesTitle.Append(highlightTitle);
-                    }`
+`if (e.Title.Contains("|") == false) { runPropertiesTitle.Append(highlightTitle); }`
 
 Adapt this how you see fit.
 
