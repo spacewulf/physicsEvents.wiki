@@ -28,10 +28,7 @@ This is found within the `AssignDate` method, and is used to get the Url of the 
 
 This creates the header for the document, typically formatted like this: "Physics Seminars and Colloquia ~ April 22-27, 2024." Adjust the wording however you'd like.
 
-`                    if (e.Speaker.Contains("(") == false | e.Speaker.Contains(")") == false)
-                    {
-                        runPropertiesSpeaker.Append(highlightSpeaker);
-                    }`
+`if (e.Speaker.Contains("(") == false | e.Speaker.Contains(")") == false) { runPropertiesSpeaker.Append(highlightSpeaker); }`
 
 Adapt this how you see fit.
 
