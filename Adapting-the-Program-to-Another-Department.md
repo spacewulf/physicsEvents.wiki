@@ -4,6 +4,6 @@ This will be a difficult task, as the fact that it uses the physics website is b
 
 ## Program.cs
 
-'string eventsUrl = "http://events.umich.edu/group/1965/rss?v=2&html_output=true"`
+`string eventsUrl = "http://events.umich.edu/group/1965/rss?v=2&html_output=true"`
 
 This is the link to the RSS feed listed on the Physics website under all-events. Change this to the RSS feed of whatever department you'd like.
