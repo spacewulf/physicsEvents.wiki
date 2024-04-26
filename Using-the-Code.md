@@ -8,4 +8,20 @@ In order to build it yourself, simply download the source code and open the phys
 
 # Running the Program 
 
-Once you have the latest build, run the .exe file. From there, you will be given a few options, running the program, modifying the settings, and quitting. Upon first launch, you will need to modify the settings, as by default it has no path or filename to write to. The syntax of the path is as follows: `c:\users\kees wolterstorff\desktop\` You must have a trailing backslash, and this is not case-sensitive. The syntax of the path is slightly different, as it *is* case-sensitive, and will always be written to .docx file. As such, you are encouraged to omit the .docx part of the name, lest you want the file to be called `filename.docx.docx`.
+## First Launch
+
+Once you have the latest build, run the .exe file. From there, you will be given a few options, running the program, modifying the settings, and quitting. Upon first launch, you will need to modify the settings, as by default it has no path or filename to write to. 
+
+## Modifying the Settings
+
+The syntax of the path is as follows: `c:\users\kees wolterstorff\desktop\` You must have a trailing backslash, you must have the drive letter, and this is not case-sensitive. The syntax of the path is slightly different, as it *is* case-sensitive, and will always be written to .docx file. As such, you are encouraged to omit the .docx part of the name, lest you want the file to be called `filename.docx.docx`.
+
+## Running the program
+
+Once you have modified the settings to your heart's content, you can now run the program. To do so, press 1 and enter at the main menu, and enter the dates you want to look at. 
+
+Note: the dates you enter here have to follow a certain syntax, but it isn't very strict. The program will advise you to put it in MM/DD format, but it can also understand MM/DD/YYYY format. To find all the formats it will accept, look here: [.NET DateTime Syntax](https://learn.microsoft.com/en-us/dotnet/standard/base-types/custom-date-and-time-format-strings).
+
+If the date you've entered causes the program to crash, then that means that whatever you entered is not in the correct formatting. Re-run the program and re-do it to get the desired result. 
+
+Once you've entered both the start and end dates, the program will take a few seconds while it parses the information you want, and will output it to a .docx file in the location and of the name you chose earlier. This completes the task of the program. 
